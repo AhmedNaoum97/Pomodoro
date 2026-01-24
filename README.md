@@ -37,7 +37,7 @@ JavaScript - logic and interactivity
 
 How to run locally:
 
-➡️ git clone https://github.com/AhmedNaoum97/pomodoro-timer.git
+➡️ git clone https://github.com/AhmedNaoum97/pomodoro.git
 
 ➡️ cd pomodoro-timer
 
@@ -55,3 +55,5 @@ How to run locally:
 
 ## Author
 Ahmed Naoum➡️ https://github.com/AhmedNaoum97
+
+Live Preview: https://ahmednaoum97.github.io/Pomodoro/
