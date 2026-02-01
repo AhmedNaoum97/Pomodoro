@@ -56,4 +56,4 @@ How to run locally:
 ## Author
 Ahmed Naoum➡️ https://github.com/AhmedNaoum97
 
-Live Preview: https://ahmednaoum97.github.io/Pomodoro/
+Live Preview: https://ahmednaoum97.github.io/pomodoro/
