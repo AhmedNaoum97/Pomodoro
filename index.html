@@ -1,35 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
     <title>Pomodoro Timer</title>
-</head>
+  </head>
 <body>
+  <main class="container">
+    <p class="app-label">Productivity App</p>
+    <h1>Pomodoro Timer</h1>
+    <p class="app-description">
+      Stay focused during work sessions and take breaks at the right time.
+    </p>
 
-    <div class="container">
-        <h1>Pomodoro Timer</h1>
-
-        <!-- Session type buttons -->
-        <div class="session-controls">
-          <button id="work-btn">Work</button>
-          <button id="short-break-btn">Short Break</button>
-          <button id="long-break-btn">Long Break</button>
-        </div>
-
-        <!-- Timer display -->
-        <div id="timer-display">25:00</div>
-    
-
-        <!-- Buttons -->
-        <div class="controls">
-          <button id="start-btn">Start</button>
-          <button id="pause-btn">Pause</button>
-          <button id="reset-btn">Reset</button>
-        </div>
+    <div class="session-controls">
+      <button id="work-btn">Work</button>
+      <button id="short-break-btn">Short Break</button>
+      <button id="long-break-btn">Long Break</button>
     </div>
-    
-    <script src="script.js"></script>
+
+    <section class="timer-card">
+      <p class="session-status">Current Session</p>
+      <div id="timer-display">25:00</div>
+
+      <div class="progress-track">
+        <div id="progress-bar"></div>
+      </div>
+    </section>
+
+    <div class="controls">
+      <button id="start-btn">Start</button>
+      <button id="pause-btn">Pause</button>
+      <button id="reset-btn">Reset</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>

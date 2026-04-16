@@ -1,50 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-color: #0f172a;
+  --card-color: #1e293b;
+  --card-secondary: #334155;
+  --text-color: #f8fafc;
+  --muted-text: #cbd5e1;
+  --accent-color: #22c55e;
+  --accent-hover: #16a34a;
+  --danger-color: #ef4444;
+  --warning-color: #f59e0b;
+  --border-color: rgba(255, 255, 255, 0.08);
+  --shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
 }
 
 .container {
-    background-color: rgba(255, 255, 255, 0);
-    padding: 30px;
-    border-radius: 10px;
-    text-align: center;
-    box-shadow: 0 0 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  background-color: rgba(15, 23, 42, 0.75);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 32px 24px;
+  box-shadow: var(--shadow);
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+.app-label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent-color);
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+.app-description {
+  color: var(--muted-text);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.session-controls,
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.session-controls {
+  margin-bottom: 24px;
+}
+
+.timer-card {
+  background-color: var(--card-color);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  padding: 28px 20px;
+  margin-bottom: 24px;
+}
+
+.session-status {
+  font-size: 0.9rem;
+  color: var(--muted-text);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 #timer-display {
-    font-size: 4rem;
-    margin: 20px 0; 
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 20px;
 }
 
+.progress-track {
+  width: 100%;
+  height: 12px;
+  background-color: var(--card-secondary);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+#progress-bar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-color), #4ade80);
+  border-radius: 999px;
+}
 
 button {
-    font-size: 1rem;
-    padding: 10px 20px;
-    margin: 0 6px;
-    border-radius: 8px;
-    border: none;
-    background-color: #ffffff;
-    color: #333;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-    transition: background-color 0.2s, color 0.1s ease, box-shadow 0.2s;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
 }
 
-button:hover {
-    background-color: #eee;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-}
-.controls {
-    margin-top: 10px;
+.session-controls button {
+  background-color: var(--card-secondary);
+  color: var(--text-color);
 }
 
-.active-session {
-    background-color: #ff6b6b;
-    color: white;
-    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+.session-controls button:hover {
+  background-color: #475569;
+}
+
+#start-btn {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+#start-btn:hover {
+  background-color: var(--accent-hover);
+}
+
+#pause-btn {
+  background-color: var(--warning-color);
+  color: white;
+}
+
+#reset-btn {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.controls button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+button:focus {
+  outline: 3px solid rgba(255, 255, 255, 0.2);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 24px 18px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  #timer-display {
+    font-size: 3rem;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .session-controls,
+  .controls {
+    flex-direction: column;
+  }
 }
